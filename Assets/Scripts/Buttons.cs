@@ -12,4 +12,9 @@ public class Button : MonoBehaviour
     {
         SceneManager.LoadScene("Title");
     }
+
+    public void OpenGame()
+    {
+        SceneManager.LoadScene("GameModeSelect");
+    }
 }

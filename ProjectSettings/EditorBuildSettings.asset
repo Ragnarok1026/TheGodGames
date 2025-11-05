@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Settings.unity
     guid: 393da4ea2bb2b5c49988497b76b3095b
+  - enabled: 1
+    path: Assets/Scenes/GameModeSelect.unity
+    guid: 8cf54368b24fcd143b25fa1eb7e3acf4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
